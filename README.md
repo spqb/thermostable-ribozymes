@@ -1,12 +1,14 @@
 # Biophysics-informed generative models for thermostable ribozymes
 
+[![Preprint](https://img.shields.io/badge/bioRxiv-10.64898%2F2026.11.21.768297-BF2636)](https://www.biorxiv.org/content/10.64898/2026.11.21.768297v1)
 [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24418219-1682D4)](https://doi.org/10.5281/zenodo.24418219)
 
 ![Graphical abstract](docs/graphical-abstract-ribozymes.png)
 
-Code and data of *"Biophysics-informed generative models improve activity and thermostability of designed
-ribozymes"*. Starting from Azoarcus group I intron variants that self-splice at 37 °C but not at 60 °C, we sample
-variants with 5–10 additional substitutions from an effective Hamiltonian that combines
+Code and data of *"[Biophysics-informed generative models improve activity and thermostability of designed
+ribozymes](https://www.biorxiv.org/content/10.64898/2026.11.21.768297v1)"* (preprint, bioRxiv
+2026.11.21.768297). Starting from Azoarcus group I intron variants that self-splice at 37 °C but not at 60 °C,
+we sample variants with 5–10 additional substitutions from an effective Hamiltonian that combines
 
 - a DCA (Potts) model of the intron family, $H_{\mathrm{gen}}$, which keeps the sequences functionally plausible, and
 - a structure-based potential from the Turner nearest-neighbour model (ViennaRNA),
